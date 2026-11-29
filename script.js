@@ -43,7 +43,7 @@ let doors = Array.from(document.getElementsByClassName('door'));
 let show = (e) =>{
     let id = Number(e.target.id);
     let today = new Date();
-    let open = new Date(); // !!!ÄNDERN
+    let open =  new Date(2026, 11, id)
 
     if (open <= today){
         title.innerText = `${id}. Dezember - ${list[id-1]['title']}`;
