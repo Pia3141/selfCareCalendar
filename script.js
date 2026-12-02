@@ -56,7 +56,7 @@ let show = (e) =>{
             }
         else if(list[id-1]['type']=='video')
             {
-                field.innerHTML += `<iframe width="560" height="315" src="${list[id-1].link}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
+                field.innerHTML += `<iframe class="media" src="${list[id-1].link}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`
             }
         else{
             field.innerHTML += `<img width="20%" src="https://cdn.pixabay.com/photo/2016/11/20/00/03/holly-1841718_1280.png">`
