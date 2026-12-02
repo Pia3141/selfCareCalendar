@@ -67,6 +67,11 @@ let show = (e) =>{
 
 }}
 
+modal.addEventListener('hidden.bs.modal', () => {
+    document.getElementById('modal-body').innerHTML = '';
+    
+});
+
 doors.forEach((d)=>{
     d.addEventListener('click', show);
 })
